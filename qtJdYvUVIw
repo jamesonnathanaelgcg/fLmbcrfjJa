@@ -1,0 +1,16 @@
+import random
+
+def random_number():
+    return random.randint(1, 100)
+
+def random_list(length):
+    return [random_number() for _ in range(length)]
+
+def sum_of_list(lst):
+    return sum(lst)
+
+length = random_number()
+lst = random_list(length)
+
+result = sum_of_list(lst)
+print(result)
